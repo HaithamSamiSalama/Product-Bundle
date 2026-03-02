@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include gulfcement *.css
+recursive-include gulfcement *.csv
+recursive-include gulfcement *.html
+recursive-include gulfcement *.ico
+recursive-include gulfcement *.js
+recursive-include gulfcement *.json
+recursive-include gulfcement *.md
+recursive-include gulfcement *.png
+recursive-include gulfcement *.py
+recursive-include gulfcement *.svg
+recursive-include gulfcement *.txt
+recursive-exclude gulfcement *.pyc
